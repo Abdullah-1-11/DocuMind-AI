@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/Static/chatbot.css">
+    <title>Chatbot</title>
+</head>
+
+<body>
+    <h1>User chatbot page</h1>
+    <div class="history" id="history">
+
+    </div>
+    <div class="main">
+        <label for="question">Ask Question: </label>
+        <input type="text" name="question" id="question">
+        <button onclick="aireply()">Submit</button>
+        <button onclick="logout()">Logout</button>
+    </div>
+    <div class="answer">
+        <p id="output"></p>
+    </div>
+    
+    <script src="/Static/chatbot.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+# =========================
+# Core Web Framework
+# =========================
+fastapi
+uvicorn
+
+# =========================
+# Template Rendering
+# =========================
+jinja2
+
+# =========================
+# Session Management
+# =========================
+itsdangerous
+
+# =========================
+# Database (PostgreSQL)
+# =========================
+psycopg2-binary
+
+# =========================
+# AI / RAG Stack
+# =========================
+langchain-community
+langchain-ollama
+chromadb
+sentence-transformers
+
+# =========================
+# PDF Processing
+# =========================
+pypdf
+
+# =========================
+# Note:
+# Ollama (Qwen model) is external runtime
+# It is NOT installed via pip
+# Install separately from: https://ollama.ai
+# =========================

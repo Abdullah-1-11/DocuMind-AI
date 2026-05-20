@@ -1,0 +1,152 @@
+/* ===== Google Font ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    linear-gradient(rgba(15,23,42,0.88), rgba(15,23,42,0.88)),
+    url("https://images.unsplash.com/photo-1557683316-973673baf926?q=80&w=1600&auto=format&fit=crop");
+    background-size:cover;
+    background-position:center;
+    overflow:hidden;
+    padding:20px;
+}
+
+/* ===== Container (same feel as signup but slightly more compact) ===== */
+.container{
+    width:400px;
+    padding:38px 32px;
+    border-radius:24px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.15);
+    box-shadow:0 10px 40px rgba(0,0,0,0.45);
+    animation:fadeIn 0.8s ease;
+}
+
+/* ===== Heading ===== */
+.container h2{
+    color:#fff;
+    text-align:center;
+    font-size:1.9rem;
+    margin-bottom:8px;
+    font-weight:700;
+    letter-spacing:0.5px;
+}
+
+/* ===== Subtitle ===== */
+.subtitle{
+    color:#cbd5e1;
+    text-align:center;
+    font-size:13.5px;
+    margin-bottom:28px;
+}
+
+/* ===== Labels ===== */
+label{
+    color:#f8fafc;
+    font-size:14px;
+    font-weight:500;
+    display:block;
+    margin-bottom:8px;
+}
+
+/* ===== Inputs (same as signup, consistent UI system) ===== */
+input{
+    width:100%;
+    height:50px;
+    padding:0 16px;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,0.15);
+    background:rgba(255,255,255,0.07);
+    outline:none;
+    color:white;
+    font-size:15px;
+    margin-bottom:16px;
+    transition:0.3s ease;
+}
+
+/* Placeholder */
+input::placeholder{
+    color:#cbd5e1;
+}
+
+/* Focus */
+input:focus{
+    border:1px solid #38bdf8;
+    background:rgba(255,255,255,0.12);
+    box-shadow:0 0 15px rgba(56,189,248,0.35);
+    transform:scale(1.01);
+}
+
+/* ===== Button ===== */
+button{
+    width:100%;
+    height:52px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(135deg,#06b6d4,#6366f1);
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.35s ease;
+    margin-top:10px;
+    letter-spacing:0.5px;
+}
+
+button:hover{
+    transform:translateY(-2px) scale(1.02);
+    box-shadow:0 10px 25px rgba(99,102,241,0.45);
+}
+
+/* ===== Status message ===== */
+.container p{
+    text-align:center;
+    margin-top:16px;
+    color:#e2e8f0;
+    font-size:14px;
+}
+
+/* ===== Link ===== */
+.container a{
+    color:#38bdf8;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.container a:hover{
+    color:#818cf8;
+    text-shadow:0 0 8px rgba(129,140,248,0.6);
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(18px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ===== Responsive ===== */
+@media(max-width:500px){
+    .container{
+        width:100%;
+        padding:32px 24px;
+    }
+}
